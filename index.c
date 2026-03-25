@@ -26,7 +26,7 @@ int main(){
                if(semiPrime(num)){
                               printf("the number is semiprime");
                }else printf("the number is not semiprime");
-               return 0;
+               return ;
 
 
 }
